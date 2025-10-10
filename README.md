@@ -53,7 +53,15 @@ TelecomX-Churn-Analysis/
   - `matplotlib`
   - `requests`
 
-Puedes instalarlas ejecutando:
+## Instalación y ejecución
+
+Clona este repositorio  
+   ```bash
+   git clone https://github.com/FranOlivec/Challange2_TelecomX_AluraLATAM.git
+   cd Challange2_TelecomX_AluraLATAM
+
+## Puedes instalarlas ejecutando:
 
 ```bash
 pip install -r requirements.txt
+
